@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>ORBIT で開く</title>
+<style>body{font-family:system-ui,sans-serif;margin:2em;line-height:1.6}code{word-break:break-all}a.b{display:inline-block;margin-top:1em;padding:.8em 1.4em;background:#2563eb;color:#fff;border-radius:8px;text-decoration:none}</style></head>
+<body><h1>ORBIT で開く</h1><p>ORBIT が直接開かなかったときの予備のページです。パスはこの端末の中だけで扱い、サーバーには送りません。</p>
+<p><code id="p"></code></p><a class="b" id="go" href="#">ORBIT で開く</a>
+<script>
+var p=decodeURIComponent(location.hash.slice(1));document.getElementById('p').textContent=p||'（パスがありません）';
+document.getElementById('go').href='intent://phys1cz0.github.io/orbit/open?p='+encodeURIComponent(p)+'#Intent;scheme=https;package=dev.orbit.app;end';
+</script></body></html>
